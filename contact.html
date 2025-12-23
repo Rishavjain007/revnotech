@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Revnotech Research</title>
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#0f766e',
+                        accent: '#059669',
+                        dark: '#111827',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans bg-light dark:bg-dark text-gray-800 dark:text-gray-200 transition-colors duration-300">
+    <!-- Header/Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-md">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <a href="index.html" class="flex items-center space-x-2">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">R</span>
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold text-primary dark:text-white">Revnotech Research</h1>
+                            <p class="text-xs text-gray-500 dark:text-gray-400">Market Research & Data Analytics</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Home</a>
+                    <a href="about.html" class="font-medium hover:text-accent dark:hover:text-accent transition">About Us</a>
+                    <a href="services.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Services</a>
+                    <a href="industries.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Industries</a>
+                    <a href="methodology.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Methodology</a>
+                    <a href="why-choose-us.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Why Choose Us</a>
+                    <a href="contact.html" class="font-medium text-primary dark:text-blue-300 hover:text-accent dark:hover:text-accent transition">Contact</a>
+                </nav>
+
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center space-x-4">
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-moon text-gray-800 dark:text-yellow-300"></i>
+                        <i class="fas fa-sun text-yellow-500 dark:text-gray-400 hidden"></i>
+                    </button>
+                    
+                    <!-- Mobile Menu Button -->
+                    <button id="mobile-menu-button" class="lg:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                        <i class="fas fa-bars text-gray-800 dark:text-gray-200"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="hidden lg:hidden mt-4 pb-2 border-t dark:border-gray-700">
+                <div class="flex flex-col space-y-3 pt-4">
+                    <a href="index.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Home</a>
+                    <a href="about.html" class="font-medium hover:text-accent dark:hover:text-accent transition">About Us</a>
+                    <a href="services.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Services</a>
+                    <a href="industries.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Industries</a>
+                    <a href="methodology.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Methodology</a>
+                    <a href="why-choose-us.html" class="font-medium hover:text-accent dark:hover:text-accent transition">Why Choose Us</a>
+                    <a href="contact.html" class="font-medium text-primary dark:text-blue-300 hover:text-accent dark:hover:text-accent transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="py-12 bg-gradient-to-r from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20">
+        <div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center">
+                <h1 class="text-4xl md:text-5xl font-bold mb-6">Contact Us</h1>
+                <p class="text-xl text-gray-600 dark:text-gray-400">Get in touch with our team for insightful market research solutions tailored to your needs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Information -->
+                <div class="section-transition">
+                    <h2 class="text-3xl font-bold mb-8">Get In Touch</h2>
+                    
+                    <div class="space-y-8 mb-10">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/10 dark:bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-primary dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Our Office</h3>
+                                <p class="text-gray-600 dark:text-gray-400">47 A, Pandey Villa, Bharat Nagar, Lucknow – 226021, Uttar Pradesh, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/10 dark:bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-primary dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Phone Number</h3>
+                                <a href="tel:+917007124727" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-blue-400 transition">+91 7007124727</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/10 dark:bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-primary dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Email Address</h3>
+                                <a href="mailto:info@revnotechresearch.com" class="text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-blue-400 transition">info@revnotechresearch.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-primary/10 dark:bg-primary/20 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-primary dark:text-blue-400 text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Business Hours</h3>
+                                <p class="text-gray-600 dark:text-gray-400">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p class="text-gray-600 dark:text-gray-400">Saturday: 10:00 AM - 2:00 PM</p>
+                                <p class="text-gray-600 dark:text-gray-400">Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Map -->
+                    <div class="mt-12">
+                        <h3 class="text-2xl font-bold mb-6">Our Location</h3>
+                        <div id="map" class="w-full h-64 rounded-xl overflow-hidden shadow-lg">
+                            <!-- Google Map will be loaded here -->
+                        </div>
+                        <p class="text-gray-500 dark:text-gray-400 text-sm mt-3">Located in the heart of Lucknow, easily accessible from all parts of the city.</p>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl p-8 section-transition">
+                    <h2 class="text-3xl font-bold mb-2">Send Us a Message</h2>
+                    <p class="text-gray-600 dark:text-gray-400 mb-8">Fill out the form below and our team will get back to you within 24 hours.</p>
+                    
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="first-name" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                            </div>
+                            
+                            <div>
+                                <label for="last-name" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Email Address *</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                        </div>
+                        
+                        <div>
+                            <label for="company" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Company / Organization</label>
+                            <input type="text" id="company" name="company" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                        </div>
+                        
+                        <div>
+                            <label for="service" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Service Interested In</label>
+                            <select id="service" name="service" class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition">
+                                <option value="">Select a service</option>
+                                <option value="healthcare">Healthcare & Pharma Research</option>
+                                <option value="brand">Brand & Consumer Research</option>
+                                <option value="media">Media & Opinion Research</option>
+                                <option value="loyalty">Loyalty & CX Studies</option>
+                                <option value="survey">Survey Data Collection</option>
+                                <option value="analytics">Data Analytics</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 dark:text-gray-300 font-medium mb-2">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent dark:bg-gray-900 transition"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-105">
+                            Send Message <i class="fas fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-primary to-secondary">
+        <div class="container mx-auto px-4 text-center text-white">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Schedule a Consultation</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto opacity-90">Book a free 30-minute consultation with our research experts to discuss your project requirements.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:+917007124727" class="bg-white text-primary hover:bg-gray-100 font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105">
+                    <i class="fas fa-phone mr-2"></i> Call Now
+                </a>
+                <a href="mailto:info@revnotechresearch.com" class="bg-transparent border-2 border-white hover:bg-white/10 font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105">
+                    <i class="fas fa-envelope mr-2"></i> Email Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">R</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Revnotech Research</h3>
+                            <p class="text-sm text-gray-400">Market Research & Data Analytics</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">Providing accurate, transparent, and innovative research solutions to help businesses make informed decisions.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="industries.html" class="text-gray-400 hover:text-white transition">Industries</a></li>
+                        <li><a href="methodology.html" class="text-gray-400 hover:text-white transition">Methodology</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html#healthcare" class="text-gray-400 hover:text-white transition">Healthcare & Pharma Research</a></li>
+                        <li><a href="services.html#brand" class="text-gray-400 hover:text-white transition">Brand & Consumer Research</a></li>
+                        <li><a href="services.html#media" class="text-gray-400 hover:text-white transition">Media & Opinion Research</a></li>
+                        <li><a href="services.html#loyalty" class="text-gray-400 hover:text-white transition">Loyalty & CX Studies</a></li>
+                        <li><a href="services.html#survey" class="text-gray-400 hover:text-white transition">Survey Data Collection</a></li>
+                        <li><a href="services.html#analytics" class="text-gray-400 hover:text-white transition">Data Analytics</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                            <span class="text-gray-400">47 A, Pandey Villa, Bharat Nagar, Lucknow – 226021, Uttar Pradesh, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-primary mr-3"></i>
+                            <a href="tel:+917007124727" class="text-gray-400 hover:text-white transition">+91 7007124727</a>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-primary mr-3"></i>
+                            <a href="mailto:info@revnotechresearch.com" class="text-gray-400 hover:text-white transition">info@revnotechresearch.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm mb-4 md:mb-0">&copy; 2023 Revnotech Research. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="privacy-policy.html" class="text-gray-400 hover:text-white text-sm transition">Privacy Policy</a>
+                    <a href="terms.html" class="text-gray-400 hover:text-white text-sm transition">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

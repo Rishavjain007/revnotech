@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revnotech Research | Market Research & Data Analytics</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/custom.css" />
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1e40af",
+              secondary: "#0f766e",
+              accent: "#059669",
+              dark: "#111827",
+              light: "#f8fafc",
+            },
+            fontFamily: {
+              sans: ["Inter", "system-ui", "sans-serif"],
+            },
+            animation: {
+              "fade-in": "fadeIn 0.8s ease-in-out",
+              "slide-up": "slideUp 0.6s ease-out",
+              "pulse-slow": "pulse 3s infinite",
+            },
+          },
+        },
+      };
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body
+    class="font-sans bg-light dark:bg-dark text-gray-800 dark:text-gray-200 transition-colors duration-300"
+  >
+    <!-- Header/Navigation -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md shadow-md"
+    >
+      <div class="container mx-auto px-4 py-3">
+        <div class="flex justify-between items-center">
+          <!-- Logo -->
+          <div class="flex items-center space-x-2">
+            <div
+              class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center"
+            >
+              <span class="text-white font-bold text-xl">R</span>
+            </div>
+            <div>
+              <h1 class="text-xl font-bold text-primary dark:text-white">
+                Revnotech Research
+              </h1>
+              <p class="text-xs text-gray-500 dark:text-gray-400">
+                Market Research & Data Analytics
+              </p>
+            </div>
+          </div>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden lg:flex items-center space-x-8">
+            <a
+              href="index.html"
+              class="font-medium text-primary dark:text-blue-300 hover:text-accent dark:hover:text-accent transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >About Us</a
+            >
+            <a
+              href="services.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Services</a
+            >
+            <a
+              href="industries.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Industries</a
+            >
+            <a
+              href="methodology.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Methodology</a
+            >
+            <a
+              href="why-choose-us.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Why Choose Us</a
+            >
+            <a
+              href="contact.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Contact</a
+            >
+          </nav>
+
+          <!-- Theme Toggle & Mobile Menu Button -->
+          <div class="flex items-center space-x-4">
+            <!-- Theme Toggle -->
+            <button
+              id="theme-toggle"
+              class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition"
+            >
+              <i class="fas fa-moon text-gray-800 dark:text-yellow-300"></i>
+              <i
+                class="fas fa-sun text-yellow-500 dark:text-gray-400 hidden"
+              ></i>
+            </button>
+
+            <!-- Mobile Menu Button -->
+            <button
+              id="mobile-menu-button"
+              class="lg:hidden p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition"
+            >
+              <i class="fas fa-bars text-gray-800 dark:text-gray-200"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div
+          id="mobile-menu"
+          class="hidden lg:hidden mt-4 pb-2 border-t dark:border-gray-700"
+        >
+          <div class="flex flex-col space-y-3 pt-4">
+            <a
+              href="index.html"
+              class="font-medium text-primary dark:text-blue-300 hover:text-accent dark:hover:text-accent transition"
+              >Home</a
+            >
+            <a
+              href="about.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >About Us</a
+            >
+            <a
+              href="services.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Services</a
+            >
+            <a
+              href="industries.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Industries</a
+            >
+            <a
+              href="methodology.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Methodology</a
+            >
+            <a
+              href="why-choose-us.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Why Choose Us</a
+            >
+            <a
+              href="contact.html"
+              class="font-medium hover:text-accent dark:hover:text-accent transition"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Us Page - Main Content Section -->
+    <section
+      class="py-12 bg-gradient-to-r from-primary/10 to-secondary/10 dark:from-primary/20 dark:to-secondary/20"
+    >
+      <div class="container mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <h1 class="text-4xl md:text-5xl font-bold mb-6">
+            About Revnotech Research
+          </h1>
+          <p class="text-xl text-gray-600 dark:text-gray-400">
+            Pioneering market research and data analytics solutions from the
+            heart of Uttar Pradesh.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16">
+      <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="section-transition">
+            <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Founded in Lucknow, Uttar Pradesh, Revnotech Research has grown to
+              become a trusted partner for businesses seeking actionable
+              insights through rigorous market research and data analytics.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400 mb-6">
+              Our journey began with a simple mission: to provide accurate,
+              transparent, and innovative research solutions that empower
+              organizations to make informed decisions in an increasingly
+              complex marketplace.
+            </p>
+            <p class="text-gray-600 dark:text-gray-400 mb-8">
+              Today, we serve clients across India and beyond, specializing in
+              healthcare, consumer goods, media, and various other sectors,
+              always maintaining our commitment to excellence and client
+              satisfaction.
+            </p>
+
+            <div class="flex items-center space-x-4">
+              <div class="text-center">
+                <div class="text-3xl font-bold text-primary dark:text-blue-400">
+                  5+
+                </div>
+                <div class="text-gray-600 dark:text-gray-400">
+                  Years Experience
+                </div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-primary dark:text-blue-400">
+                  150+
+                </div>
+                <div class="text-gray-600 dark:text-gray-400">
+                  Projects Completed
+                </div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-primary dark:text-blue-400">
+                  50+
+                </div>
+                <div class="text-gray-600 dark:text-gray-400">
+                  Happy Clients
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-transition">
+            <div
+              class="bg-gradient-to-br from-primary to-secondary rounded-2xl overflow-hidden shadow-2xl"
+            >
+              <div class="p-8 text-white">
+                <h3 class="text-2xl font-bold mb-6">Our Mission & Vision</h3>
+
+                <div class="mb-8">
+                  <div class="flex items-center mb-4">
+                    <div
+                      class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center mr-4"
+                    >
+                      <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h4 class="text-xl font-bold">Our Mission</h4>
+                  </div>
+                  <p>
+                    To deliver precise, actionable market intelligence through
+                    innovative research methodologies, enabling our clients to
+                    navigate market complexities with confidence and achieve
+                    sustainable growth.
+                  </p>
+                </div>
+
+                <div>
+                  <div class="flex items-center mb-4">
+                    <div
+                      class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center mr-4"
+                    >
+                      <i class="fas fa-eye"></i>
+                    </div>
+                    <h4 class="text-xl font-bold">Our Vision</h4>
+                  </div>
+                  <p>
+                    To be recognized as India's most trusted and innovative
+                    market research partner, known for our commitment to
+                    accuracy, transparency, and client-centric solutions that
+                    drive meaningful business outcomes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-16 bg-gray-50 dark:bg-gray-800">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">
+            Our Leadership Team
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
+            Meet the experienced professionals who guide our research
+            initiatives and ensure the highest standards of quality.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Team Member 1 -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-500 transform hover:-translate-y-2"
+          >
+            <div class="h-48 bg-gradient-to-r from-blue-400 to-teal-400"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-1">Dr. Arjun Patel</h3>
+              <p class="text-primary dark:text-blue-400 font-medium mb-4">
+                Founder & Research Director
+              </p>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                PhD in Statistics with 15+ years of experience in market
+                research and data analytics across healthcare and consumer
+                sectors.
+              </p>
+              <div class="flex space-x-3">
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fas fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-500 transform hover:-translate-y-2"
+          >
+            <div
+              class="h-48 bg-gradient-to-r from-purple-400 to-pink-400"
+            ></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-1">Priya Sharma</h3>
+              <p class="text-primary dark:text-blue-400 font-medium mb-4">
+                Head of Healthcare Research
+              </p>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                MSc in Epidemiology with 12+ years specializing in
+                pharmaceutical market research and clinical trial analytics.
+              </p>
+              <div class="flex space-x-3">
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fas fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div
+            class="bg-white dark:bg-gray-800 rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition duration-500 transform hover:-translate-y-2"
+          >
+            <div class="h-48 bg-gradient-to-r from-green-400 to-blue-400"></div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold mb-1">Rahul Verma</h3>
+              <p class="text-primary dark:text-blue-400 font-medium mb-4">
+                Director of Analytics
+              </p>
+              <p class="text-gray-600 dark:text-gray-400 mb-4">
+                Expert in advanced statistical modeling and machine learning
+                applications for consumer behavior prediction.
+              </p>
+              <div class="flex space-x-3">
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="#"
+                  class="text-gray-400 hover:text-primary dark:hover:text-blue-400 transition"
+                >
+                  <i class="fas fa-envelope"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-8">
+      <div class="container mx-auto px-4">
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+          <!-- Company Info -->
+          <div>
+            <div class="flex items-center space-x-2 mb-6">
+              <div
+                class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center"
+              >
+                <span class="text-white font-bold text-xl">R</span>
+              </div>
+              <div>
+                <h3 class="text-xl font-bold">Revnotech Research</h3>
+                <p class="text-sm text-gray-400">
+                  Market Research & Data Analytics
+                </p>
+              </div>
+            </div>
+            <p class="text-gray-400 mb-6">
+              Providing accurate, transparent, and innovative research solutions
+              to help businesses make informed decisions.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition"
+              >
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div>
+            <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="index.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a
+                  href="industries.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Industries</a
+                >
+              </li>
+              <li>
+                <a
+                  href="methodology.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Methodology</a
+                >
+              </li>
+              <li>
+                <a
+                  href="contact.html"
+                  class="text-gray-400 hover:text-white transition"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div>
+            <h4 class="text-lg font-bold mb-6">Our Services</h4>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="services.html#healthcare"
+                  class="text-gray-400 hover:text-white transition"
+                  >Healthcare & Pharma Research</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html#brand"
+                  class="text-gray-400 hover:text-white transition"
+                  >Brand & Consumer Research</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html#media"
+                  class="text-gray-400 hover:text-white transition"
+                  >Media & Opinion Research</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html#loyalty"
+                  class="text-gray-400 hover:text-white transition"
+                  >Loyalty & CX Studies</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html#survey"
+                  class="text-gray-400 hover:text-white transition"
+                  >Survey Data Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="services.html#analytics"
+                  class="text-gray-400 hover:text-white transition"
+                  >Data Analytics</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Contact Info -->
+          <div>
+            <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+            <ul class="space-y-4">
+              <li class="flex items-start">
+                <i class="fas fa-map-marker-alt text-primary mt-1 mr-3"></i>
+                <span class="text-gray-400"
+                  >47 A, Pandey Villa, Bharat Nagar, Lucknow – 226021, Uttar
+                  Pradesh, India</span
+                >
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-phone text-primary mr-3"></i>
+                <a
+                  href="tel:+917007124727"
+                  class="text-gray-400 hover:text-white transition"
+                  >+91 7007124727</a
+                >
+              </li>
+              <li class="flex items-center">
+                <i class="fas fa-envelope text-primary mr-3"></i>
+                <a
+                  href="mailto:info@revnotechresearch.com"
+                  class="text-gray-400 hover:text-white transition"
+                  >info@revnotechresearch.com</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center"
+        >
+          <p class="text-gray-400 text-sm mb-4 md:mb-0">
+            &copy; 2023 Revnotech Research. All rights reserved.
+          </p>
+          <div class="flex space-x-6">
+            <a
+              href="privacy-policy.html"
+              class="text-gray-400 hover:text-white text-sm transition"
+              >Privacy Policy</a
+            >
+            <a
+              href="terms.html"
+              class="text-gray-400 hover:text-white text-sm transition"
+              >Terms & Conditions</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
